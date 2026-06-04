@@ -294,11 +294,10 @@ export default function Windows({
         return <Minesweeper />;
       case "cv":
         return (
-          <img
-            src="/cv.jpg"
-            alt="CV"
-            className="w-full h-full object-contain bg-gray-100"
-            draggable={false}
+          <iframe
+            src="/Ermal_Muhaxheri_CV.pdf"
+            className="w-full h-full border-none"
+            title="CV"
           />
         );
     }
